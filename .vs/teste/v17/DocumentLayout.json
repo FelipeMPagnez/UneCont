@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|e:\\felipe\\documentos\\curriculo\\entrevista\\unecount\\desafiounecont\\teste\\teste\\wwwroot\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|solutionrelative:teste\\wwwroot\\js\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|e:\\felipe\\documentos\\curriculo\\entrevista\\unecount\\desafiounecont\\teste\\teste\\controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|solutionrelative:teste\\controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|e:\\felipe\\documentos\\curriculo\\entrevista\\unecount\\desafiounecont\\teste\\teste\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|solutionrelative:teste\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|e:\\felipe\\documentos\\curriculo\\entrevista\\unecount\\desafiounecont\\teste\\teste\\models\\notafiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|solutionrelative:teste\\models\\notafiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|e:\\felipe\\documentos\\curriculo\\entrevista\\unecount\\desafiounecont\\teste\\teste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8F08B7E-F13B-499B-BC89-007E2C4E72EB}|teste\\teste.csproj|solutionrelative:teste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\Program.cs",
+              "RelativeDocumentMoniker": "teste\\Program.cs",
+              "ToolTip": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\Program.cs",
+              "RelativeToolTip": "teste\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T12:44:42.952Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotaFiscal.cs",
+              "DocumentMoniker": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\Models\\NotaFiscal.cs",
+              "RelativeDocumentMoniker": "teste\\Models\\NotaFiscal.cs",
+              "ToolTip": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\Models\\NotaFiscal.cs",
+              "RelativeToolTip": "teste\\Models\\NotaFiscal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T12:49:36.648Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotasController.cs",
+              "DocumentMoniker": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\Controllers\\NotasController.cs",
+              "RelativeDocumentMoniker": "teste\\Controllers\\NotasController.cs",
+              "ToolTip": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\Controllers\\NotasController.cs",
+              "RelativeToolTip": "teste\\Controllers\\NotasController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCwAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T12:55:52.227Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.html",
+              "DocumentMoniker": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\wwwroot\\Index.html",
+              "RelativeDocumentMoniker": "teste\\wwwroot\\Index.html",
+              "ToolTip": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\wwwroot\\Index.html",
+              "RelativeToolTip": "teste\\wwwroot\\Index.html",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACwAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-18T13:12:42.142Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Script.js",
+              "DocumentMoniker": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\wwwroot\\js\\Script.js",
+              "RelativeDocumentMoniker": "teste\\wwwroot\\js\\Script.js",
+              "ToolTip": "E:\\Felipe\\Documentos\\curriculo\\Entrevista\\UneCount\\DesafioUneCont\\teste\\teste\\wwwroot\\js\\Script.js",
+              "RelativeToolTip": "teste\\wwwroot\\js\\Script.js",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-18T13:13:14.485Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

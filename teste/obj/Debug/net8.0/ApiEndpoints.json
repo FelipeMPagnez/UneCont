@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "teste.Controllers.NotasController",
+    "Method": "CadastrarNota",
+    "RelativePath": "api/Notas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nota",
+        "Type": "teste.Models.NotaFiscal",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "teste.Controllers.NotasController",
+    "Method": "ListarNotas",
+    "RelativePath": "api/Notas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "teste.Controllers.NotasController",
+    "Method": "FiltrarNotas",
+    "RelativePath": "api/Notas/filtrar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomeCliente",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "teste.Controllers.NotasController",
+    "Method": "OrdenarNotas",
+    "RelativePath": "api/Notas/ordenar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
